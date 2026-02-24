@@ -1,0 +1,3 @@
+si vamos a usar metodos con parametos y argumentos usamos lambda (SI TENGO PARAMETROS USO LAMBDA)
+
+y si vamos a usar metodos sin argumentos, el command,  (los command no deben tener parentesis)
